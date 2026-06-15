@@ -1,4 +1,4 @@
-# InfnetFood
+# InfnetFood - App de Delivery
 
 InfnetFood é um aplicativo mobile de delivery de comidas desenvolvido em React Native com Expo, como projeto acadêmico do curso de Engenharia de Software do Instituto Infnet.
 

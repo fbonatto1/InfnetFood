@@ -129,6 +129,8 @@ const RESTAURANTS = [
 ];
 
 const getGoogleMapsHTML = (restaurants) => {
+const GOOGLE_MAPS_API_KEY = process.env.EXPO_PUBLIC_GOOGLE_MAPS_API_KEY;
+
   const markers = restaurants
     .map(
       (r) => `
@@ -185,7 +187,7 @@ const getGoogleMapsHTML = (restaurants) => {
       </script>
 
       <script
-        src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBGp6CHZc606lyHZIsdJgRkjXgLxab00LM&callback=initMap"
+        src="https://maps.googleapis.com/maps/api/js?key=${GOOGLE_MAPS_API_KEY}&callback=initMap"
         async defer>
       </script>
     </body>
